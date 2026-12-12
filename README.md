@@ -5,7 +5,7 @@
 **Task:** 1 of 3 – Call a Public API  
 **API:** Open Food Facts  
 **Tool:** Postman  
-**Status:** Completed
+
 
 ## About the Internship
 
@@ -111,4 +111,4 @@ The Postman collection includes:
 
 ---
 
-**Nexlevr Internship – Beginner Track | Task 1 of 3**
+**[Nexlevr](https://github.com/Nexlevr) Internship – Beginner Track | Task 1 of 3**
